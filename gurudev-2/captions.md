@@ -9,3 +9,13 @@ Keep apart: guru-stick and guru-empty (same host); guru-dating, guru-mars, guru-
 | guru-retired | 19 s | #ad "I'm done now itself." Would you pass on your life's work this calmly? @gurudev #artofliving #Gurudev #SriSri #daveasprey |
 | guru-confuse | 22.0 s | #ad Confused about something right now? Gurudev says it may be a good sign. @gurudev #artofliving #Gurudev #SriSri #daveasprey |
 | guru-empty | 17.2 s | #ad Do you plan what you'll say, or just show up? Dr. Michael Gervais asked Gurudev. @gurudev #artofliving #Gurudev #SriSri #michaelgervais |
+
+Third set (12-26, afternoon). Same rules. Keep apart: guru-robe and guru-movie (same host); guru-ball and guru-purpose (same host).
+
+| id | length | caption |
+|---|---|---|
+| guru-movie | 22.6 s | #ad Comedy, tragedy or thriller: which one is your life right now? Dave Asprey asked Gurudev about his. @gurudev #artofliving #Gurudev #SriSri #daveasprey |
+| guru-robe | 17.1 s | #ad Dave Asprey asked about the white robe, and the answer has a three-piece suit in it. @gurudev #artofliving #Gurudev #SriSri #daveasprey |
+| guru-follow | 17.0 s | #ad How do you stay humble when people follow you? Dr. Michael Gervais asked Gurudev. @gurudev #artofliving #Gurudev #SriSri #michaelgervais |
+| guru-purpose | 18.1 s | #ad Do you know your life's purpose yet? Gurudev suggests starting with what it isn't. @gurudev #artofliving #Gurudev #SriSri #mayimbialik |
+| guru-ball | 15.8 s | #ad Where is the starting point of a tennis ball? Gurudev on the biggest question of all. @gurudev #artofliving #Gurudev #SriSri #mayimbialik |
