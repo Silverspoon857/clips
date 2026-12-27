@@ -21,3 +21,17 @@ Keep a day apart: cg-firstsong with cg-lastnote and cg-duet (same song); cg-airb
 | cg-airbag | 22.9 s | #ad A talking guinea pig with the hardest job in the movie 😂 Cloud Girl, in theaters January 8. #CloudGirl |
 | cg-ticket | 13.0 s | #ad Pulled over in the middle of the sky 😂 Cloud Girl, in theaters January 8. #CloudGirl |
 | cg-name | 21.3 s | #ad Does your name match you? Hers really doesn't 😂 Cloud Girl, in theaters January 8. #CloudGirl |
+
+Batch 2 (12-27). Post order: cg-takes, cg-brilliant, cg-nightmare, cg-screen, cg-panic, cg-book, cg-mission, cg-grumpy.
+Keep a day apart: cg-brilliant, cg-grumpy, cg-screen, cg-firstsong, cg-lastnote and cg-duet (same song; cg-grumpy also shows movie shots seen in cg-duet); cg-takes with cg-badly (same session); cg-panic, cg-mission and cg-wish (same trailer, same end card); cg-nightmare with cg-airbag.
+
+| id | length | caption |
+|---|---|---|
+| cg-takes | 11.1 s | #ad Three takes of one line. Which one goes in the movie? Vote 1, 2 or 3 👇 Cloud Girl, in theaters January 8. #CloudGirl |
+| cg-brilliant | 13.5 s | #ad One word every singer wants to hear at the end 🥹 Cloud Girl, in theaters January 8. #CloudGirl |
+| cg-nightmare | 14.4 s | #ad Are you the girl or the guinea pig on a flight? 😂 Cloud Girl, in theaters January 8. #CloudGirl |
+| cg-screen | 14.1 s | #ad Movie on the big screen, singer behind the glass ☁️ Cloud Girl, in theaters January 8. #CloudGirl |
+| cg-panic | 18.9 s | #ad Uncle of the year is having a very long day 😂 Cloud Girl, in theaters January 8. #CloudGirl |
+| cg-book | 12.6 s | #ad She returned a book she never bought 😂 Cloud Girl, in theaters January 8. #CloudGirl |
+| cg-mission | 19.1 s | #ad Who would you call to help you save the world? 🥹 Cloud Girl, in theaters January 8. #CloudGirl |
+| cg-grumpy | 10.2 s | #ad Tag the friend who asks to go home first 😂 Cloud Girl, in theaters January 8. #CloudGirl |
