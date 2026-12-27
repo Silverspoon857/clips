@@ -19,3 +19,10 @@ Third set (12-26, afternoon). Same rules. Keep apart: guru-robe and guru-movie (
 | guru-follow | 17.0 s | #ad How do you stay humble when people follow you? Dr. Michael Gervais asked Gurudev. @gurudev #artofliving #Gurudev #SriSri #michaelgervais |
 | guru-purpose | 18.1 s | #ad Do you know your life's purpose yet? Gurudev suggests starting with what it isn't. @gurudev #artofliving #Gurudev #SriSri #mayimbialik |
 | guru-ball | 15.8 s | #ad Where is the starting point of a tennis ball? Gurudev on the biggest question of all. @gurudev #artofliving #Gurudev #SriSri #mayimbialik |
+
+Fourth set (12-27), made for a breakout. Same rules. guru-fallen is not next to guru-stick, guru-empty or guru-follow (same host). guru-outfit first.
+
+| id | length | caption |
+|---|---|---|
+| guru-outfit | 19.4 s | #ad Colombia's FARC rebels wouldn't meet him because of what he was wearing. Then this happened. @gurudev #artofliving #Gurudev #SriSri #mayimbialik |
+| guru-fallen | 15.4 s | #ad What does he think of gurus who fall? Dr. Michael Gervais asked him straight. @gurudev #artofliving #Gurudev #SriSri #michaelgervais |
