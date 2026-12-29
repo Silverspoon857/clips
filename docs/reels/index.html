@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reel editing samples</title>
+<meta name="claude:search" content="A one-page portfolio of three vertical sample reels made by a clip editing service: a gaming highlight, a podcast cut and an animated explainer for coaches. Visitors play the videos, read what was edited in each, and see the starting price and how to begin. Black type on bright yellow with three phone-shaped videos side by side. Also a showreel or video editor portfolio.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<style>
+*{box-sizing:border-box;min-width:0}
+body{color-scheme:light;margin:0;background:#ffd21f;color:#121212;font:17px/1.5 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+.band{padding:clamp(32px,5vw,72px) max(5vw,16px)}
+.in{max-width:1080px;margin:auto}
+h1,h2,h3{font-stretch:118%;font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5.4vw,52px);max-width:15em}
+h2{font-size:clamp(28px,3.6vw,38px)}
+h3{font-size:21px;margin:16px 0 6px}
+p{margin:0;max-width:62ch}
+.lead{font-size:19px;margin:14px 0 30px}
+.reels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.6vw,32px)}
+video{display:block;width:100%;aspect-ratio:9/16;border-radius:20px;background:#121212;object-fit:cover}
+video:focus-visible,a:focus-visible{outline:3px solid #1a34ea;outline-offset:3px}
+.small{font-size:14px;margin-top:10px}
+a{color:inherit;text-underline-offset:3px;overflow-wrap:anywhere}
+.dark{background:#121212;color:#fff}
+.offer{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,72px);align-items:start}
+.price{font-size:clamp(72px,11vw,128px);font-weight:800;font-stretch:118%;line-height:.95;color:#ffd21f}
+.price+p{font-size:21px;margin-top:10px}
+ul,ol{margin:18px 0 0;padding:0;list-style:none}
+li{padding:13px 0;border-top:1px solid #4a4a4a}
+.blue{background:#1a34ea;color:#fff}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.6vw,32px)}
+.steps li{border-top:4px solid #ffd21f}
+.steps b{display:block;font-size:21px;margin-bottom:4px}
+@media(max-width:640px){
+.reels{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:76vw;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-16px;padding:4px 16px 14px;scroll-padding:16px}
+.reels article{scroll-snap-align:start}
+.offer,.steps{grid-template-columns:minmax(0,1fr)}.steps{gap:0}}
+</style></head><body>
+<header class="band"><div class="in">
+<h1>Your long videos, turned into designed reels</h1>
+<p class="lead">Three samples, three kinds of creator. Press play with the sound on.</p>
+<div class="reels" tabindex="-1">
+<article><video controls playsinline preload="none" poster="gaming.jpg" src="gaming.mp4" aria-label="Gaming sample reel, 20 seconds"></video>
+<h3>Streams and gaming</h3><p>Twenty seconds of race turned into a story, with a rewind, freeze frames, callouts and a payoff.</p>
+<p class="small">Gameplay: <a href="https://supertuxkart.net">SuperTuxKart</a>, CC BY-SA. Edited. This reel is shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p></article>
+<article><video controls playsinline preload="none" poster="podcast.jpg" src="podcast.mp4" aria-label="Podcast sample reel, 34 seconds"></video>
+<h3>Podcasts and interviews</h3><p>Opens on the strongest line. New backgrounds behind both speakers, key-word captions, cleaned sound and graphics that show what's being said.</p>
+<p class="small">Talk: <a href="https://archive.org/details/the-public-domain">Internet Archive &amp; Authors Alliance</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Edited.</p></article>
+<article><video controls playsinline preload="none" poster="coach.jpg" src="coach.mp4" aria-label="Coach sample reel, 26 seconds"></video>
+<h3>Coaches and businesses</h3><p>One idea explained with 3D animation, moving numbers and captions. Made from a script, with no filming.</p>
+<p class="small">All animation and music are original. The figures are an example.</p></article>
+</div></div></header>
+<section class="band dark"><div class="in offer">
+<div><div class="price">$380</div><p>a week for two finished reels every day</p><p style="margin-top:14px">That's 14 reels a week. Pay week by week and stop whenever you like.</p></div>
+<div><h2>What you get</h2><ul>
+<li>The best moments picked from your episode, stream or script</li>
+<li>Animated captions, zooms, cutaways, graphics and sound design</li>
+<li>Vertical files ready for Instagram, TikTok and YouTube Shorts</li>
+<li>One round of changes on every reel</li></ul></div>
+</div></section>
+<section class="band blue"><div class="in"><h2>Your first reel is free</h2>
+<ol class="steps">
+<li><b>Send a link</b>Reply to the message that brought you here with one of your videos.</li>
+<li><b>Get one reel</b>Up to 30 seconds, made from your own video, so you can judge the work.</li>
+<li><b>Decide</b>If you like it, start with one week. If not, you owe nothing.</li></ol></div></section>
+<footer class="band"><div class="in"><p class="small" style="margin:0">These are samples, not client work. The people and projects shown didn't commission them and don't endorse this service. The podcast sample uses the speakers' own voices; the other two use computer voices.</p></div></footer>
+<script>{const v=[...document.querySelectorAll('video')];v.forEach(a=>a.addEventListener('play',()=>v.forEach(b=>b!==a&&b.pause())))}</script>
+</body></html>
